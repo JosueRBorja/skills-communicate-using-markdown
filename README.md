@@ -1,5 +1,9 @@
 # Communicate using Markdown
 
+`github-skills` · `markdown` · `documentation`
+
+> Compara el texto fuente con la vista renderizada para comprobar títulos, imágenes y listas.
+
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey JosueRBorja!
